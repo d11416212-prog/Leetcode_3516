@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\123\Leetcode_3516\obj\Debug\net8.0\Leetcode_3516.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\123\Leetcode_3516\obj\Debug\net8.0\Leetcode_3516.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\123\Leetcode_3516\obj\Debug\net8.0\Leetcode_3516.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\123\Leetcode_3516\obj\Debug\net8.0\Leetcode_3516.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\123\Leetcode_3516\bin\Debug\net8.0\Leetcode_3516.exe
+C:\Users\Administrator\Desktop\123\Leetcode_3516\bin\Debug\net8.0\Leetcode_3516.deps.json
+C:\Users\Administrator\Desktop\123\Leetcode_3516\bin\Debug\net8.0\Leetcode_3516.runtimeconfig.json
+C:\Users\Administrator\Desktop\123\Leetcode_3516\bin\Debug\net8.0\Leetcode_3516.dll
+C:\Users\Administrator\Desktop\123\Leetcode_3516\bin\Debug\net8.0\Leetcode_3516.pdb
+C:\Users\Administrator\Desktop\123\Leetcode_3516\obj\Debug\net8.0\Leetcode_3516.dll
+C:\Users\Administrator\Desktop\123\Leetcode_3516\obj\Debug\net8.0\refint\Leetcode_3516.dll
+C:\Users\Administrator\Desktop\123\Leetcode_3516\obj\Debug\net8.0\Leetcode_3516.pdb
+C:\Users\Administrator\Desktop\123\Leetcode_3516\obj\Debug\net8.0\Leetcode_3516.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\123\Leetcode_3516\obj\Debug\net8.0\ref\Leetcode_3516.dll
